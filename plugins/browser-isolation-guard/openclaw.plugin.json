@@ -1,0 +1,7 @@
+{
+  "id": "browser-isolation-guard",
+  "name": "Browser Isolation Guard",
+  "description": "Restrict the interactive browser tool to the whatsapp_web sub-agent only. Blocks the native `browser` tool on Jarvis (whatsapp) and all other whatsapp_* agents, so only whatsapp_web can drive the browser.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

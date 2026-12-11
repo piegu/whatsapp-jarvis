@@ -1,0 +1,12 @@
+{
+  "id": "promise-watcher",
+  "name": "Promise Watcher",
+  "description": "Quality watcher (post-message, ~0 token). Triggers scripts/watcher/watcher_run.py after each outbound reply (incremental sqlite read + local bekko classification + promises/alerts writes), and re-injects open high-confidence promises + recent behavioral notes into the root agent context at the next turn (agent_turn_prepare). Captures and records; NEVER reasons, never blocks.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

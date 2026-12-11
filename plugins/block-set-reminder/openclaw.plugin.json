@@ -1,0 +1,7 @@
+{
+  "id": "block-set-reminder",
+  "name": "Block Set Reminder",
+  "description": "Block the legacy set_reminder.py tool so every dated event must go through Google Calendar (whatsapp_calendar). Hard technical block, not a soft instruction.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

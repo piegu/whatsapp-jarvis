@@ -1,0 +1,9 @@
+[Unit]
+Description=Daily OpenClaw gateway restart and health verification
+After=openclaw-gateway.service
+
+[Service]
+Type=oneshot
+# Restart the gateway detached: restarting a unit this unit depends on from
+# inside the unit gets the oneshot killed by systemd job contention (SIGTERM).
+ExecStart=/bin/bash -c '/usr/bin/systemd-run --user --unit=openclaw-gateway-restart-job systemctl --user restart openclaw-gateway.service; for attempt in {1..60}; do code=$(/usr/bin/curl -s -o /dev/null -w "%%{http_code}" http://127.0.0.1:18789/ || true); [ "$code" = 200 ] && exit 0; /bin/sleep 3; done; exit 1'

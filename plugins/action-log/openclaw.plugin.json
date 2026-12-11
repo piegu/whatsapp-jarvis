@@ -1,0 +1,7 @@
+{
+  "id": "action-log",
+  "name": "Action Log (Outbound)",
+  "description": "Append-only registry of every WhatsApp message actually delivered (message_sending hook). Gives the assistant a verifiable source for any claim about its own past actions. Zero tokens, zero latency beyond a file append.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

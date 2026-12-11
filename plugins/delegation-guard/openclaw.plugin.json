@@ -1,0 +1,12 @@
+{
+  "id": "delegation-guard",
+  "name": "Declared Delegation and Web Registry Guard",
+  "description": "Blocks generic, self and undeclared Jarvis sub-agent spawning, and blocks whatsapp_web stealth searches that omit --registry.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

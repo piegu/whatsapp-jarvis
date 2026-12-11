@@ -1,0 +1,7 @@
+{
+  "id": "calendar-conflict-guard",
+  "name": "Calendar Conflict Guard",
+  "description": "Hard technical conflict check on create-event/update-event via the Google freebusy API; blocks overlapping writes unless the user explicitly confirmed ([overlap-confirmed] marker).",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

@@ -1,0 +1,7 @@
+{
+  "id": "wiki-outbound-archive",
+  "name": "Wiki Outbound Archive",
+  "description": "Archive files sent by Jarvis/sub-agents (generated/edited) into the wiki via archive-wiki.py --force.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

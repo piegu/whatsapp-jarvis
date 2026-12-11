@@ -1,0 +1,10 @@
+[Unit]
+Description=Purge stale language-state.json entries (daily 02:00)
+After=network-online.target
+Wants=network-online.target
+# Mount the filesystem containing the project before starting.
+RequiresMountsFor=__REPO__
+
+[Service]
+Type=oneshot
+ExecStart=__REPO__/.venv/bin/python3 __REPO__/scripts/tools/update_language_state.py --purge

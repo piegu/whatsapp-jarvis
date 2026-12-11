@@ -1,0 +1,7 @@
+{
+  "id": "email-subject-encoding",
+  "name": "Email Subject Encoding",
+  "description": "Encodes non-ASCII email subjects as RFC 2047 (=?UTF-8?B?...?=) before they reach the google-workspace MCP, so Gmail does not mangle accented titles into mojibake.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

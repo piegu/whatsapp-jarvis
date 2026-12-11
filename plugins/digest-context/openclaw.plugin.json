@@ -1,0 +1,7 @@
+{
+  "id": "digest-context",
+  "name": "Digest Context",
+  "description": "Injects the pre-computed email/calendar snapshots into the root agent context for read-only questions whose live latency would exceed a threshold (0 token, no delegation).",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

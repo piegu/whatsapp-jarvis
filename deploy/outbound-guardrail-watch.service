@@ -1,0 +1,13 @@
+[Unit]
+After=network-online.target
+Wants=network-online.target
+RequiresMountsFor=__REPO__
+Description=Jarvis outbound guardrail watchdog (re-enable if disabled)
+
+[Service]
+Type=oneshot
+WorkingDirectory=__REPO__
+ExecStart=/usr/bin/python3 __REPO__/scripts/ops/outbound-guardrail-watch.py --log
+
+[Install]
+WantedBy=multi-user.target

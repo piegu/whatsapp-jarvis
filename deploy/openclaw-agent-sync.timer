@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Jarvis agent bootstrap sync every 5 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+Unit=openclaw-agent-sync.service
+
+[Install]
+WantedBy=timers.target

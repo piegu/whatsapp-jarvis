@@ -1,0 +1,15 @@
+{
+  "id": "durable-tasks",
+  "name": "Durable Tasks",
+  "description": "Records Jarvis's durable task proposals, approvals and receipts; re-injects open tasks into the root-agent context every turn; exposes 0-token durable_task_* tools. Never contacts the user; never blocks.",
+  "contracts": {
+    "tools": ["durable_task_propose", "durable_task_status", "durable_task_list"]
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

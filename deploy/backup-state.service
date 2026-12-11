@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily encrypted backup of Jarvis state
+After=network-online.target
+RequiresMountsFor=__REPO__
+
+[Service]
+Type=oneshot
+WorkingDirectory=__REPO__
+Nice=10
+ExecStart=__REPO__/.venv/bin/python3 __REPO__/scripts/ops/backup_state.py
+TimeoutStartSec=900

@@ -1,0 +1,13 @@
+[Unit]
+Description=Verify Jarvis anticipation context report was regenerated
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=__USER__
+WorkingDirectory=__REPO__
+ExecStart=/usr/bin/python3 __REPO__/scripts/ops/verify-anticipation-report.py --log
+
+[Install]
+WantedBy=multi-user.target

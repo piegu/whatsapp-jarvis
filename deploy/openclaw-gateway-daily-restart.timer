@@ -1,0 +1,10 @@
+[Unit]
+Description=Restart OpenClaw gateway daily at 05:00
+
+[Timer]
+OnCalendar=*-*-* 05:00:00 UTC
+Persistent=true
+RandomizedDelaySec=0
+
+[Install]
+WantedBy=timers.target

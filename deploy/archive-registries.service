@@ -1,0 +1,13 @@
+[Unit]
+Description=Archive stale Jarvis web/understanding registry blocks
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=__USER__
+WorkingDirectory=__REPO__
+ExecStart=/usr/bin/python3 __REPO__/scripts/ops/archive-registries.py --apply
+
+[Install]
+WantedBy=multi-user.target

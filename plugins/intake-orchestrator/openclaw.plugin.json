@@ -1,0 +1,62 @@
+{
+  "id": "intake-orchestrator",
+  "name": "Intake Orchestrator",
+  "description": "Orchestrates the pre-Jarvis intake pipeline: receive (language + media paths), scan (AV + type + size via inbound_scan.py, then semantic verdict via guardrail_inbound.py), extract (extract_media.py), archive (archive-wiki.py), and inject (inject-context.py) the prepared context into Jarvis. Each stage is independently enable/disable-able via config.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "stages": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "receive": {
+            "type": "boolean",
+            "default": true
+          },
+          "scan": {
+            "type": "boolean",
+            "default": true
+          },
+          "guardrailInbound": {
+            "type": "boolean",
+            "default": false
+          },
+          "extract": {
+            "type": "boolean",
+            "default": true
+          },
+          "archive": {
+            "type": "boolean",
+            "default": true
+          },
+          "inject": {
+            "type": "boolean",
+            "default": true
+          }
+        }
+      },
+      "mediaScope": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "disabledAgents": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "disabledAgentPrefixes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

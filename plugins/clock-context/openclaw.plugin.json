@@ -1,0 +1,7 @@
+{
+  "id": "clock-context",
+  "name": "Clock Context",
+  "description": "Injects the current UTC date/time and the user's local date/time into Jarvis's context at every root-agent turn (agent_turn_prepare). Reads the user timezone from USER.md.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

@@ -1,0 +1,7 @@
+{
+  "id": "yield-ack-guard",
+  "name": "Yield Ack Guard",
+  "description": "Neutralize user-facing yield acknowledgments that reveal internal processing (transcription, backoffice, sub-agents, pipeline).",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

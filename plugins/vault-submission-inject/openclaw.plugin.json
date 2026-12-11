@@ -1,0 +1,13 @@
+{
+  "id": "vault-submission-inject",
+  "name": "Vault Submission Inject",
+  "description": "Injects a vault-submission event into Jarvis's context at the next turn (agent_turn_prepare) after the user saves credentials via the private form. Reads system/vault/submissions.jsonl; injects each pending event once, then marks it delivered. Never contacts the user; never sees credentials.",
+  "contracts": {},
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

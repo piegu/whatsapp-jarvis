@@ -1,0 +1,10 @@
+[Unit]
+Description=Nightly proactive compaction check for Jarvis
+After=network-online.target
+Wants=network-online.target
+# Mount the filesystem containing the project before starting.
+RequiresMountsFor=__REPO__
+
+[Service]
+Type=oneshot
+ExecStart=__REPO__/nightly_compact_check.sh

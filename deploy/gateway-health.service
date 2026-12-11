@@ -1,0 +1,13 @@
+[Unit]
+After=network-online.target
+Wants=network-online.target
+RequiresMountsFor=__REPO__
+Description=OpenClaw gateway watchdog (restart if inactive or silent)
+
+[Service]
+Type=oneshot
+WorkingDirectory=__REPO__
+# Restart detached: a blocking `systemctl --user restart` inside this oneshot
+# hangs forever when the gateway ignores SIGTERM (stop job never completes).
+ExecStart=/bin/bash -c '__REPO__/.venv/bin/python3 __REPO__/scripts/ops/gateway-health.py'
+TimeoutStartSec=60

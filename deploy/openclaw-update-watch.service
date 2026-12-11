@@ -1,0 +1,10 @@
+[Unit]
+Description=OpenClaw version surveillance (installed vs npm latest + GitHub release notes)
+After=network-online.target
+Wants=network-online.target
+RequiresMountsFor=__REPO__
+
+[Service]
+Type=oneshot
+WorkingDirectory=__REPO__
+ExecStart=/bin/bash -c '__REPO__/.venv/bin/python3 __REPO__/scripts/ops/openclaw_update_watch.py'

@@ -1,0 +1,12 @@
+[Unit]
+After=network-online.target
+Wants=network-online.target
+RequiresMountsFor=__REPO__
+Description=Quality watcher (periodic incremental capture, 30-min backstop)
+
+[Service]
+Type=oneshot
+WorkingDirectory=__REPO__
+# bash wrapper: direct ExecStart of a venv python under the user manager returned
+# 216/GROUP; /bin/bash -c runs cleanly (same pattern as check-wiki-run.service).
+ExecStart=/bin/bash -c '__REPO__/.venv/bin/python3 __REPO__/scripts/watcher/watcher_run.py --json'

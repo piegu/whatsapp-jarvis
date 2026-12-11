@@ -1,0 +1,7 @@
+{
+  "id": "wiki-write-guard",
+  "name": "Wiki Write Guard",
+  "description": "Block write/edit/apply_patch calls that target the wiki vault unless the calling agent is the dedicated wiki agent.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

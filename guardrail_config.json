@@ -1,0 +1,19 @@
+{
+ "expected_language": "fr",
+ "outbound": {
+  "enabled": false,
+  "timeout_s": 5,
+  "retries_script": 1,
+  "max_rephrasing": 1,
+  "static_message": "Oops, a technical issue occurred on my side while I was preparing your reply. My support team is already on it. Do you need anything else?",
+  "security_dir": "logs/security",
+  "llm_enabled": true
+ },
+ "inbound": {
+  "enabled": true,
+  "llm_timeout_s": 5,
+  "user_facing_block_message": "I can't process this request.",
+  "user_facing_technical_message": "Oops, a technical issue occurred on my side while processing your message. My support team is already on it. Could you try again in a few moments?",
+  "evasion_detection": true
+ }
+}

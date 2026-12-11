@@ -1,0 +1,11 @@
+{
+  "name": "delegation-guard",
+  "version": "1.0.0",
+  "description": "Declared-agent delegation and mandatory web-search registry guard.",
+  "main": "index.js",
+  "private": true,
+  "type": "module",
+  "openclaw": {
+    "extensions": ["./index.js"]
+  }
+}

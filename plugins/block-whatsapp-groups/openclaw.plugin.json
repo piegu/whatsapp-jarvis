@@ -1,0 +1,12 @@
+{
+  "id": "block-whatsapp-groups",
+  "name": "Block WhatsApp Groups (Outbound)",
+  "description": "Blocks ALL outbound WhatsApp messages to groups/newsletters (@g.us / @newsletter), on message_sending and reply_payload_sending. Generic, clone-safe: no phone number or accountId hard-coded.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,14 @@
+[Unit]
+Description=Re-apply Jarvis OpenClaw dist patches (media isolation + path redaction) after OpenClaw upgrades
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+Environment=HOME=__HOME__
+Environment=PATH=/usr/bin:/usr/local/bin:/bin
+ExecStart=/bin/bash __REPO__/scripts/ops/reapply-openclaw-patches.sh
+ExecStartPost=-/bin/bash -c "__REPO__/.venv/bin/python3 __REPO__/scripts/ops/system_check.py --full >> __REPO__/logs/system-check.log 2>&1"
+
+[Install]
+WantedBy=default.target

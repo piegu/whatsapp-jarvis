@@ -1,0 +1,5 @@
+[Unit]
+Description=Automatic Jarvis source commit
+[Service]
+Type=oneshot
+ExecStart=__REPO__/scripts/ops/git_autocommit.sh

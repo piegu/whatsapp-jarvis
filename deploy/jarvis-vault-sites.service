@@ -1,0 +1,6 @@
+[Unit]
+Description=Jarvis daily regeneration of VAULT_SITES.md
+
+[Service]
+Type=oneshot
+ExecStart=__REPO__/.venv/bin/python3 __REPO__/scripts/credentials/vault_sites.py

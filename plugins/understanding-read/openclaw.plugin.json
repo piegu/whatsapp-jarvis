@@ -1,0 +1,17 @@
+{
+  "id": "understanding-read",
+  "name": "Understanding Read",
+  "description": "Exposes understanding_read only to the root whatsapp agent so Jarvis can verify and deliver a persisted synthesis without filesystem or shell access.",
+  "contracts": {
+    "tools": [
+      "understanding_read"
+    ]
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "user-search",
+  "name": "User Search",
+  "description": "Semantic keyword search over the user profile store (USER.md, user-knowledge.md, user-update-draft.md, runs.log) so Jarvis can recall durable facts about the human on demand.",
+  "contracts": {
+    "tools": ["user_search"]
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

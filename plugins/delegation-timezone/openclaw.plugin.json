@@ -1,0 +1,12 @@
+{
+  "id": "delegation-timezone",
+  "name": "Delegation Timezone",
+  "description": "Prefixes every delegation message (sessions_spawn) of a system agent with the user's timezone, read from USER.md.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

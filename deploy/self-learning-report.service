@@ -1,0 +1,10 @@
+[Unit]
+After=network-online.target
+Wants=network-online.target
+RequiresMountsFor=__REPO__
+Description=Self-learning nightly report (generate + email to report_email)
+
+[Service]
+Type=oneshot
+WorkingDirectory=__REPO__
+ExecStart=/bin/bash -c '__REPO__/plugins/self-learning/scripts/nightly_wrapper.sh'

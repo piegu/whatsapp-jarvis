@@ -1,0 +1,8 @@
+[Unit]
+Description=Check wiki-maintenance run result (daily 04:20)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=__REPO__/scripts/ops/check_wiki_run.sh

@@ -1,0 +1,12 @@
+{
+  "id": "self-learning",
+  "name": "Self-learning System",
+  "description": "Unified self-learning plugin: observe -> analyse -> act. Nightly report (02:30) reads all already-recorded sources (trajectory_runtime_events, transcript_events, watcher, user_profile, health logs) and sends one report to instance.json.report_email. No realtime capture, no WhatsApp send. V1 = report only; V2 = auto-repair.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

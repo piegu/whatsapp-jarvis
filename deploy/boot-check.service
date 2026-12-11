@@ -1,0 +1,10 @@
+[Unit]
+Description=Verification apres demarrage (timers, services, rapport)
+After=network-online.target
+RequiresMountsFor=__REPO__
+[Service]
+Type=oneshot
+ExecStart=__REPO__/scripts/ops/boot_check.sh
+TimeoutStartSec=900
+[Install]
+WantedBy=default.target

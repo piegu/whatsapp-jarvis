@@ -1,0 +1,10 @@
+{
+  "text_default": "openrouter/deepseek/deepseek-v4-flash-0731",
+  "text_veille": "openrouter/deepseek/deepseek-v4-flash-0731",
+  "text_guardrail": "openrouter/typesafe/jev-router",
+  "image_default": "openrouter/deepseek/deepseek-v4-flash-0731",
+  "image_gen_default": "openrouter/google/gemini-3.1-flash-image-preview",
+  "image_edit_default": "openrouter/google/gemini-3.1-flash-image-preview",
+  "video_gen_default": "google/gemini-3.1-flash-image",
+  "video_enabled": false
+}

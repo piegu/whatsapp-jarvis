@@ -1,0 +1,7 @@
+{
+  "id": "context-tool-masking",
+  "name": "Context Tool Masking",
+  "description": "Narrow the tool surface submitted to the model for the root whatsapp agent so sub-agent business tools (exec/read/write/edit/process/apply_patch, web_fetch/web_search/browser, google-workspace) never appear in Jarvis's context. Sub-agents keep their tools.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

@@ -1,0 +1,7 @@
+{
+  "id": "message-dedup",
+  "name": "Message Dedup (Outbound)",
+  "description": "Blocks an outbound WhatsApp message identical to one already sent to the same target within the last few seconds (LLM duplicate tool-call guard). Native OpenClaw hook, no external machinery.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

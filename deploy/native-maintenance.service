@@ -1,0 +1,10 @@
+[Unit]
+Description=Native OpenClaw maintenance (tasks audit + maintenance + sessions cleanup)
+After=network-online.target
+Wants=network-online.target
+# Mount the filesystem containing the project before starting.
+RequiresMountsFor=__REPO__
+
+[Service]
+Type=oneshot
+ExecStart=__REPO__/native_maintenance.sh

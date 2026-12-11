@@ -1,0 +1,7 @@
+[Unit]
+Description=Commit auto toutes les heures
+[Timer]
+OnCalendar=*-*-* *:50:00
+Persistent=true
+[Install]
+WantedBy=timers.target

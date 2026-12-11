@@ -1,0 +1,25 @@
+{
+  "id": "web-watch",
+  "name": "Web Watch",
+  "description": "Veille back-office for whatsapp_veille: propose/refine/finalize/cancel watches, manage schedule/channels, inject the [WEB WATCHES] context block into the veille sub-agent. Exposes web_watch_* tools only to whatsapp_veille.",
+  "contracts": {
+    "tools": [
+      "web_watch_propose",
+      "web_watch_list",
+      "web_watch_edit",
+      "web_watch_set_schedule",
+      "web_watch_set_channel",
+      "web_watch_finalize",
+      "web_watch_cancel",
+      "web_watch_sync_cron",
+      "web_watch_apply_cron"
+    ]
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

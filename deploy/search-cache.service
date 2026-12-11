@@ -1,0 +1,13 @@
+[Unit]
+Description=Semantic cache proxy in front of SearXNG
+After=network-online.target
+RequiresMountsFor=__REPO__
+
+[Service]
+ExecStart=__REPO__/.venv/bin/python3 __REPO__/scripts/tools/search_cache_proxy.py
+Restart=always
+RestartSec=3
+MemoryMax=300M
+
+[Install]
+WantedBy=default.target

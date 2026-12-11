@@ -1,0 +1,23 @@
+[Unit]
+Description=Jarvis local language-intent server (bekko embedding via PyTorch)
+After=network-online.target
+Wants=network-online.target
+# Mount the filesystem containing the project before starting.
+RequiresMountsFor=__REPO__
+
+[Service]
+Type=simple
+ExecStart=__REPO__/.venv/bin/python3 __REPO__/scripts/intake/intent_server.py
+Restart=always
+RestartSec=5
+MemoryHigh=1200M
+MemoryMax=1500M
+Environment=TMPDIR=__REPO__/tmp
+Environment=XDG_CACHE_HOME=__REPO__/models/cache
+Environment=HOME=__HOME__
+Environment=INTENT_HOST=127.0.0.1
+Environment=INTENT_PORT=8766
+Environment=HF_HOME=__REPO__/models/hf
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,12 @@
+{
+  "id": "web-results-false-negative-guard",
+  "name": "Web Results False-Negative Guard",
+  "description": "Blocks user-facing 'site unreachable/blocked' messages when the web registry holds a recent successful result for that site; wakes the root to deliver the real result.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

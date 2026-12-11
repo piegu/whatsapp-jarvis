@@ -1,0 +1,15 @@
+{
+  "id": "anticipation-inject",
+  "name": "Anticipation Inject",
+  "description": "Injects the anticipation sub-agent's short English report into Jarvis's context at the next turn (agent_turn_prepare). Reads system/anticipation/context-report.md; re-injects while pending authorizations await user approval (state ledger); exposes anticipation_resolve to close them. Never contacts the user.",
+  "contracts": {
+    "tools": ["anticipation_resolve"]
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

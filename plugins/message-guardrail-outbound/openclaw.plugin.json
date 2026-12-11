@@ -1,0 +1,12 @@
+{
+  "id": "message-guardrail-outbound",
+  "name": "Message Guardrail (Outbound)",
+  "description": "Semantic OUTBOUND guardrail (message_sending + reply_payload_sending): deterministic regex check then guardrail model verdict. 1st failure -> block + Jarvis rewrite; 2nd failure -> static message. Fail-closed. Independent of the inbound guardrail.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

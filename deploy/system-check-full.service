@@ -1,0 +1,11 @@
+[Unit]
+Description=Jarvis full system check (plugins, config, probes)
+After=network-online.target
+RequiresMountsFor=__REPO__
+
+[Service]
+Type=oneshot
+WorkingDirectory=__REPO__
+Nice=10
+ExecStart=/bin/bash -c '__REPO__/.venv/bin/python3 __REPO__/scripts/ops/system_check.py --full --alert >> __REPO__/logs/system-check.log 2>&1'
+TimeoutStartSec=300

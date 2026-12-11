@@ -1,0 +1,16 @@
+{
+  "interval_seconds": 30,
+  "loop_window_seconds": 180,
+  "loop_max_identical": 3,
+  "stall_seconds": 180,
+  "max_tool_calls_per_run": 60,
+  "model_calls_per_minute_max": 40,
+  "gateway_log_dir": "/tmp/openclaw-2000",
+  "root_agent_id": "whatsapp",
+  "notify_root": true,
+  "agents": [],
+  "progress_ping_enabled": true,
+  "progress_ping_seconds": 300,
+  "progress_ping_interval_seconds": 900,
+  "progress_ping_max_per_run": 2
+}

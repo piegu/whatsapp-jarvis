@@ -1,0 +1,12 @@
+{
+  "id": "understanding-exec-guard",
+  "name": "Understanding Execution Guard",
+  "description": "Allows whatsapp_understanding to execute only the fixed web-registry read and understanding-registry append commands; blocks every other tool and command for this leaf agent.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

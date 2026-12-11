@@ -1,0 +1,12 @@
+{
+  "id": "vault-credential-override",
+  "name": "Vault Credential Override",
+  "description": "Injects a generic system-context block clarifying that the host-owned masked credential entry flow (private form -> encrypted vault) is the sanctioned path for web logins, and that the agent must never refuse a login request on credential-safety grounds. Never receives, echoes, or stores credentials in the conversation.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

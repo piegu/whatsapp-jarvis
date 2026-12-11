@@ -1,0 +1,11 @@
+[Unit]
+Description=Periodically re-apply Jarvis OpenClaw dist patches after upgrades
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=15min
+Unit=openclaw-patch-reapply.service
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,10 @@
+[Unit]
+After=network-online.target
+Wants=network-online.target
+RequiresMountsFor=__REPO__
+Description=Markdown health monitor (auto-condense over-limit bootstrap files)
+
+[Service]
+Type=oneshot
+WorkingDirectory=__REPO__
+ExecStart=/bin/bash -c '__REPO__/.venv/bin/python3 __REPO__/scripts/ops/md-health.py'

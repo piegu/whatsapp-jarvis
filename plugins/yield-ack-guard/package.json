@@ -1,0 +1,9 @@
+{
+  "name": "yield-ack-guard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "openclaw": {
+    "extensions": ["./index.js"]
+  }
+}

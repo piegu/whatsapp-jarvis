@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "updated": "2026-11-19",
+  "root_whatsapp": {
+    "tools_allow_must_be_absent": true,
+    "tools_deny_count": 55,
+    "tools_deny_forbidden_business_tools": [
+      "browser",
+      "web_fetch",
+      "web_search",
+      "exec",
+      "read",
+      "write",
+      "edit",
+      "process",
+      "apply_patch"
+    ],
+    "prompt_masking_whitelist_count": 16,
+    "masking_plugin": "context-tool-masking"
+  },
+  "subagents": {
+    "whatsapp_calendar": {
+      "deny_count": 17,
+      "allow_must_be_absent": true
+    },
+    "whatsapp_email": {
+      "deny_count": 25,
+      "allow_must_be_absent": true
+    },
+    "whatsapp_finance": {
+      "deny_count": 25,
+      "allow_must_be_absent": true
+    },
+    "whatsapp_multimedia": {
+      "deny_count": 25,
+      "allow_must_be_absent": true
+    },
+    "whatsapp_travel": {
+      "deny_count": 25,
+      "allow_must_be_absent": true
+    },
+    "whatsapp_wiki": {
+      "deny_count": 24,
+      "allow_must_be_absent": true
+    },
+    "whatsapp_docs": {
+      "deny_count": 25,
+      "allow_must_be_absent": true
+    },
+    "whatsapp_quality_auditor": {
+      "deny_count": 25,
+      "allow_must_be_absent": true
+    },
+    "whatsapp_user_profile": {
+      "deny_count": 25,
+      "allow_must_be_absent": true
+    },
+    "whatsapp_anticipation": {
+      "deny_count": 17,
+      "allow_must_be_absent": true
+    },
+    "whatsapp_web": {
+      "deny_count": 29,
+      "allow_must_be_absent": true
+    },
+    "whatsapp_anticipation_executor": {
+      "deny_count": 16,
+      "allow_must_be_absent": true
+    },
+    "whatsapp_veille": {
+      "deny_count": 32,
+      "allow_must_be_absent": true
+    },
+    "whatsapp_understanding": {
+      "deny_count": 35,
+      "allow_must_be_absent": true
+    },
+    "whatsapp_digest": {
+      "deny_count": 31,
+      "allow_must_be_absent": true
+    }
+  },
+  "required_business_tools": {
+    "whatsapp_calendar": [
+      "google-workspace__*"
+    ],
+    "whatsapp_web": [
+      "exec",
+      "browser",
+      "web_fetch",
+      "web_search"
+    ],
+    "whatsapp_email": [
+      "gmail"
+    ],
+    "whatsapp_veille": [
+      "web_watch_*"
+    ]
+  },
+  "session_check": {
+    "sqlite": "${OPENCLAW_HOME:-~/.openclaw}/agents/whatsapp_calendar/agent/openclaw-agent.sqlite",
+    "rule": "recent subagent session_nodes entries must not carry non-empty inheritedToolAllow"
+  }
+}

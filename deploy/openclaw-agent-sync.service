@@ -1,0 +1,6 @@
+[Unit]
+Description=Sync Jarvis sub-agent bootstrap docs from workspace to OpenClaw
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/env bash __REPO__/scripts/ops/sync-agent-bootstrap.sh

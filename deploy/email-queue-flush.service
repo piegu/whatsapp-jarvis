@@ -1,0 +1,10 @@
+[Unit]
+Description=Flush queued e-mails that hit the platform hourly quota
+After=network-online.target
+RequiresMountsFor=__REPO__
+
+[Service]
+Type=oneshot
+WorkingDirectory=__REPO__
+Nice=10
+ExecStart=__REPO__/.venv/bin/python3 -c "import sys; sys.path.insert(0, '__REPO__/scripts/lib'); from platform_email import flush_email_queue; flush_email_queue()"

@@ -1,0 +1,8 @@
+{
+  "name": "understanding-read",
+  "version": "1.0.0",
+  "description": "Read-only understanding registry access for Jarvis.",
+  "main": "index.js",
+  "private": true,
+  "type": "module"
+}

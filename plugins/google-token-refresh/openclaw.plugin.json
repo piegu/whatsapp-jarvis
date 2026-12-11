@@ -1,0 +1,7 @@
+{
+  "id": "google-token-refresh",
+  "name": "Google Token Refresh",
+  "description": "Detects a revoked-but-not-expired Google OAuth access token (401 Invalid Credentials) on any google-workspace MCP tool (Gmail, Calendar, Contacts) and transparently refreshes it via the refresh_token, then reloads the MCP runtime so the next call succeeds.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

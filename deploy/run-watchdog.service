@@ -1,0 +1,20 @@
+[Unit]
+Description=Run watchdog for the assistant agent system (behavioral monitor + forced stop)
+After=network-online.target
+Wants=network-online.target
+# Mount the filesystem containing the project before starting.
+RequiresMountsFor=__REPO__
+
+[Service]
+WorkingDirectory=__REPO__
+ExecStart=/usr/bin/python3 __REPO__/scripts/tools/run_watchdog.py
+Environment=TMPDIR=__REPO__/tmp
+Environment=XDG_CACHE_HOME=__REPO__/models/cache
+Environment=HF_HOME=__REPO__/models/hf
+Environment=PATH=__NODE_BIN__:/usr/local/bin:/usr/bin:/bin
+Environment=HOME=__HOME__
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

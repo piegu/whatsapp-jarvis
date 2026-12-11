@@ -1,0 +1,13 @@
+[Unit]
+Description=Purge stale Jarvis/OpenClaw backup/debug/log files
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=__USER__
+WorkingDirectory=__REPO__
+ExecStart=/usr/bin/python3 __REPO__/scripts/ops/purge-backups.py --apply
+
+[Install]
+WantedBy=multi-user.target

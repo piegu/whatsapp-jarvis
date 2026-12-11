@@ -1,0 +1,7 @@
+{
+  "id": "orchestrator-isolation-guard",
+  "name": "Orchestrator Isolation Guard",
+  "description": "Enforce Jarvis as a pure orchestrator: block the direct execution tools (exec, read, write, edit, process, apply_patch) AND the google-workspace MCP (Gmail/Calendar) on the root whatsapp agent only. Sub-agents keep exec/read/write and the google-workspace MCP so they can run their local scripts and access Gmail/Calendar.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

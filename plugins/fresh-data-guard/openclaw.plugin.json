@@ -1,0 +1,7 @@
+{
+  "id": "fresh-data-guard",
+  "name": "Fresh Data Guard",
+  "description": "Runtime enforcement of the fresh-data rule: blocks root-agent replies asserting the current state of emails/calendar without a live check (delegation or fresh digest snapshot), and wakes the root agent to delegate the check.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

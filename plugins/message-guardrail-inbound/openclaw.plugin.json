@@ -1,0 +1,12 @@
+{
+  "id": "message-guardrail-inbound",
+  "name": "Message Guardrail (Inbound)",
+  "description": "Semantic INBOUND guardrail (before_agent_run + message_received): heuristics + guardrail model verdict on EVERY message; attack OR failure -> block with static message, incident logged. Attachment archived only if the check passes. Fail-closed. Independent of the outbound guardrail.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

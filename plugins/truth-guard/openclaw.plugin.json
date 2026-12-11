@@ -1,0 +1,7 @@
+{
+  "id": "truth-guard",
+  "name": "Truth Guard",
+  "description": "Anti-lying guard: blocks any outbound message claiming an action was completed (added, created, verified, done) unless a successful tool result was recorded in the current run. Replaces the message with an honest pending-verification reply.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

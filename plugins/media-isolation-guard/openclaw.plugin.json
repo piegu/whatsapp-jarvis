@@ -1,0 +1,7 @@
+{
+  "id": "media-isolation-guard",
+  "name": "Media Isolation Guard",
+  "description": "Block OpenClaw's native media-understanding tools (view_image, pdf) for every Jarvis-system agent (whatsapp + whatsapp_*). The intake-orchestrator plugin is the single media flow for that system.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

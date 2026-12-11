@@ -1,0 +1,7 @@
+{
+  "id": "vault-spawn-guard",
+  "name": "Vault Spawn Guard",
+  "description": "Blocks sessions_spawn task text from the root orchestrator that names a vault site and instructs the sub-agent to bypass the mandatory login-first flow (RSS/aggregator/cached copy/do-not-log-in). The orchestrator must re-delegate a login-first task.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

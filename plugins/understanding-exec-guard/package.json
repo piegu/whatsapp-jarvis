@@ -1,0 +1,8 @@
+{
+  "name": "understanding-exec-guard",
+  "version": "1.0.0",
+  "description": "Registry-only execution guard for whatsapp_understanding.",
+  "main": "index.js",
+  "private": true,
+  "type": "module"
+}

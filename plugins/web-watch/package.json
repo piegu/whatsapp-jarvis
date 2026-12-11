@@ -1,0 +1,8 @@
+{
+  "name": "web-watch",
+  "version": "1.0.0",
+  "description": "Jarvis web watch workflow.",
+  "main": "index.js",
+  "private": true,
+  "type": "module"
+}

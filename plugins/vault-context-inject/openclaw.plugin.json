@@ -1,0 +1,13 @@
+{
+  "id": "vault-context-inject",
+  "name": "Vault Context Inject",
+  "description": "Injects the complete vault site metadata (handle, site, home_url, login_url — never secrets) into the whatsapp_web sub-agent's context window at every turn, so it always logs in via the vault login_url first. Never contacts the user; never sees credentials.",
+  "contracts": {},
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

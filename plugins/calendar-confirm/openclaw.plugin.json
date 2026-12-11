@@ -1,0 +1,7 @@
+{
+  "id": "calendar-confirm",
+  "name": "Calendar Confirm",
+  "description": "Sends a dedicated WhatsApp confirmation as soon as a Google Calendar event is created (google-workspace MCP create-event), independent of the (possibly suppressed) LLM reply.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

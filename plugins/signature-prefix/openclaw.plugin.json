@@ -1,0 +1,12 @@
+{
+  "id": "signature-prefix",
+  "name": "Signature Prefix",
+  "description": "Automatically prefixes every outgoing message of the root agent with its signature emoji, without relying on the LLM.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

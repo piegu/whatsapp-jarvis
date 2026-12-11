@@ -1,0 +1,10 @@
+[Unit]
+Description=Hourly 0-token email digest (rolling memory + snapshot)
+After=network-online.target
+RequiresMountsFor=__REPO__
+
+[Service]
+Type=oneshot
+WorkingDirectory=__REPO__
+Nice=10
+ExecStart=__REPO__/.venv/bin/python3 __REPO__/scripts/digest/email_digest.py
