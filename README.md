@@ -19,12 +19,13 @@ Jarvis assisted its user across a wide range of everyday tasks:
 
 - **Email**: reading the inbox and writing replies.
 - **Calendar**: managing the user's schedule.
+- **Multimedia creation** : document writing and image/audio generation.
 - **Web monitoring**: continuous watches and scheduled digests.
 - **Online actions**: operating on websites protected by login and password, through an encrypted credential vault.
 - **Anticipation**: predicting needs and requests by continuously analyzing available data (conversations, emails, calendar, and more).
 - **Constant self-improvement**: AI-driven analysis of the user's feedback on Jarvis's behavior, speech, actions, mistakes and successes — a continuous learning loop over the user's profile, preferences, habits, and personal and family history.
 
-Before the project ended, the roadmap already included online purchases, banking access, and coordination of personal and professional projects such as image, video and application generation, and document writing.
+Before the project ended, the roadmap already included online purchases, banking access, and coordination of personal and professional projects such as application generation.
 
 From a functional standpoint, Jarvis could interact with its user on their personal WhatsApp number **in writing, by voice, through text transcription, and in multiple languages**. Under the hood, it relied on an intelligent self-improvement model — both technical and behavioral — powered by AI monitoring and analysis models running permanently in the back office.
 
@@ -32,7 +33,7 @@ From a functional standpoint, Jarvis could interact with its user on their perso
 
 Pierre Guillou decided to stop the project **while it was working** and delivering on Jarvis's very purpose: assisting him daily.
 
-Starting in early November 2026, major AI companies moved into exactly this space: Meta published its own assistant initiative, and another leading assistant reached its version 1 — showing that the industry had embraced the goal of giving everyone a personal AI assistant, whether free at the entry level or at a subscription price point. The discovery of several other open-source personal-assistant projects in different countries finished convincing Pierre Guillou that **his project's core intuition was fully validated** — but that taking it further would require a serious analysis of the competition and community-driven open-source work.
+Starting in early November 2026, major AI companies moved into exactly this space: Meta published its own assistant initiative (Muse), and another leading assistant reached its version 1 as Grok Bot from SpaceX Super Intelligence and Instinct by Spear Street Technology, Inc. — showing that the industry had embraced the goal of giving everyone a personal AI assistant, whether free at the entry level or at a subscription price point. The discovery of several other private and open-source personal-assistant projects in different countries as Dots (from OpenAI), Duets (from Anthropic), OpenBot (from Synthetify Labs and Akudama GmbH also associated with Nightly Labs) and Twin (from Twin Labs SAS) finished convincing Pierre Guillou that **his project's core intuition was fully validated** — but that taking it further would require a serious analysis of the competition and community-driven open-source work.
 
 The decision was therefore made to:
 
