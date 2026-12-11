@@ -1,26 +1,8 @@
 # Jarvis on WhatsApp
 
-> **Archived experimental project — open-sourced as-is.**
-> The creator, **Pierre Guillou**, will not continue developing or maintaining this project, and will not answer issues, pull requests, or support requests. From his point of view, the project is finished. Anyone is now free to pick it up, fork it, and carry it forward — the only requirement is to credit the original creator (see [License](#license)).
+A personal AI agent that lived on WhatsApp. The experiment is finished and the code is released as-is.
 
-## Warning
-
-**By downloading, cloning, reading, running, deploying, modifying, forking, or sharing this repository, you accept this warning. If you do not accept it, do not use the code.**
-
-This project is an archived experiment. Pierre Guillou provides it for free, as-is, and finished. He is not your supplier, host, agent, advisor, or support contact. He does not maintain the code, does not watch how you use it, and does not answer issues, pull requests, or requests for help.
-
-The software and all files in this repository are provided **"AS IS"**, without warranty of any kind, express or implied, including warranties of title, non-infringement, merchantability, fitness for a particular purpose, security, accuracy, or uninterrupted operation. The entire risk as to quality, performance, and consequences is yours. You pay every cost of repair, loss, or correction.
-
-You alone decide to run it, and you alone bear what follows, including a ban or sanction by WhatsApp or Meta, a breach of their terms, messages or actions sent in your name, loss or leak of data, messages, or credentials, unwanted spending, a security flaw, harm to you or to another person, and any claim by a third party.
-
-To the maximum extent permitted by applicable law, you release Pierre Guillou and waive every claim, action, and proceeding against him, in contract, tort (including negligence), statute, or any other theory, arising out of this repository or out of its use, inability to use it, or distribution. This includes direct, indirect, special, incidental, consequential, and punitive damages, loss of data, loss of profits, and business interruption, even if he was told such damage was possible. His total liability, if a mandatory rule leaves any, is zero.
-
-If you give this code to anyone else, or if you offer support, a warranty, or a paid service around it, you do so in your own name only. You will defend Pierre Guillou and pay any loss, cost, and legal fee he incurs because of your use, your deployment, or that redistribution.
-
-You alone comply with the law and with the terms of WhatsApp, Meta, and every other service you connect. Nothing here is legal, financial, medical, or other professional advice. The name Jarvis is a homage. This project is not affiliated with Marvel, Disney, or the makers of Iron Man.
-
-If a sentence of this warning is held invalid, the rest stays in force. This warning adds to the MIT License in the file `LICENSE`. It does not replace it. Where both speak, the reading that protects the author applies, to the maximum extent permitted by law.
----
+> **Archived. No maintenance, no support.** Pierre Guillou will not develop this project further and will not answer issues, pull requests, or support requests. You may fork it and carry it forward if you credit him (see [License](#license)). **Using this code means you accept the [Warning](#warning) below.**
 
 ## Origin of the project
 
@@ -36,7 +18,7 @@ Jarvis assisted its user across a wide range of everyday tasks:
 
 - **Email**: reading the inbox and writing replies.
 - **Calendar**: managing the user's schedule.
-- **Multimedia creation** : document writing and image/audio generation.
+- **Multimedia creation**: document writing and image/audio generation.
 - **Web monitoring**: continuous watches and scheduled digests.
 - **Online actions**: operating on websites protected by login and password, through an encrypted credential vault.
 - **Anticipation**: predicting needs and requests by continuously analyzing available data (conversations, emails, calendar, and more).
@@ -85,9 +67,27 @@ The repository contains **no** WhatsApp session, conversation database, personal
 
 Anonymized templates are provided: copy `USER.example.md`, `MEMORY.example.md`, `DREAMS.example.md` and `system/user_profile/user-knowledge.example.md` to `USER.md`, `MEMORY.md`, `DREAMS.md` and `system/user_profile/user-knowledge.md`, then replace the `XXXX` placeholders. The real files are git-ignored.
 
+## Warning
+
+**Stop here before you run anything.** By downloading, cloning, running, deploying, modifying, forking, or sharing this repository, you accept this warning. If you do not accept it, do not use the code.
+
+This project is an archived experiment. Pierre Guillou provides it for free, as-is, and finished. He is not your supplier, host, agent, advisor, or support contact. He does not maintain the code, does not watch how you use it, and does not answer issues, pull requests, or requests for help.
+
+The software and all files in this repository are provided **"AS IS"**, without warranty of any kind, express or implied, including warranties of title, non-infringement, merchantability, fitness for a particular purpose, security, accuracy, or uninterrupted operation. The entire risk as to quality, performance, and consequences is yours. You pay every cost of repair, loss, or correction.
+
+You alone decide to run it, and you alone bear what follows, including a ban or sanction by WhatsApp or Meta, a breach of their terms, messages or actions sent in your name, loss or leak of data, messages, or credentials, unwanted spending, a security flaw, harm to you or to another person, and any claim by a third party.
+
+To the maximum extent permitted by applicable law, you release Pierre Guillou and waive every claim, action, and proceeding against him, in contract, tort (including negligence), statute, or any other theory, arising out of this repository or out of its use, inability to use it, or distribution. This includes direct, indirect, special, incidental, consequential, and punitive damages, loss of data, loss of profits, and business interruption, even if he was told such damage was possible. His total liability, if a mandatory rule leaves any, is zero.
+
+If you give this code to anyone else, or if you offer support, a warranty, or a paid service around it, you do so in your own name only. You will defend Pierre Guillou and pay any loss, cost, and legal fee he incurs because of your use, your deployment, or that redistribution.
+
+You alone comply with the law and with the terms of WhatsApp, Meta, and every other service you connect. Nothing here is legal, financial, medical, or other professional advice. The name Jarvis is a homage. This project is not affiliated with Marvel, Disney, or the makers of Iron Man.
+
+If a sentence of this warning is held invalid, the rest stays in force. This warning adds to the MIT License in the file `LICENSE`. It does not replace it. Where both speak, the reading that protects the author applies, to the maximum extent permitted by law.
+
 ## Getting started
 
-This is experimental software: expect to read the code, adapt it to your own environment, and make your own security and privacy decisions before running it.
+This is experimental software: expect to read the code, adapt it to your own environment, and make your own security and privacy decisions before running it. The steps below come after the [Warning](#warning). Running the code means you accept it, including the release of claims against Pierre Guillou.
 
 1. Read [system/docs/SYSTEM.md](system/docs/SYSTEM.md) for the architecture.
 2. Follow [deploy/DEPLOY.md](deploy/DEPLOY.md) for cautious local setup notes.
@@ -95,8 +95,7 @@ This is experimental software: expect to read the code, adapt it to your own env
 
 ### Important before running
 
-Do not connect this code to a personal WhatsApp account or give it personal credentials without reviewing its behavior. Several components can send messages, schedule jobs, modify local state, or invoke external services. Install only the units you need, keep credentials outside Git, and test in an isolated environment. The original deployment was highly customized; configuration and some operational scripts will require adaptation.
-Running this code means you accept the [Warning](#warning) above, including the release of claims against Pierre Guillou.
+Do not connect this code to a personal WhatsApp account or give it personal credentials without reviewing its behavior. Several components can send messages, schedule jobs, modify local state, or invoke external services. Install only the units you need, keep credentials outside Git, and test in an isolated environment. The original deployment was highly customized; configuration and some operational scripts will require adaptation. Running this code means you accept the [Warning](#warning) above, including the release of claims against Pierre Guillou.
 
 ## License
 
